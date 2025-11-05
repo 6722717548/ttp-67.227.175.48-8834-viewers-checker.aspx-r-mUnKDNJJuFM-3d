@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificate Information</title>
+  <style>
+    :root {
+      --bg: #101010;
+      --panel: #1f1f1f;
+      --panel-border: #2c2c2c;
+      --text: #eaeaea;
+      --muted: #bfbfbf;
+      --accent: #888;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+      align-items: center;
+    }
+    /* Simulated mobile top bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      background: #0c0c0c;
+      color: var(--text);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid #191919;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+    .container {
+      width: 100%;
+      max-width: 420px;
+      padding: 24px 16px 48px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    }
+    .card-header {
+      text-align: center;
+      padding: 14px 12px;
+      border-bottom: 1px solid var(--panel-border);
+      background: #222;
+      font-weight: 650;
+    }
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 12px;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--panel-border);
+      align-items: center;
+    }
+    .row:last-child { border-bottom: none; }
+    .label { color: var(--muted); }
+    .value { color: var(--text); font-weight: 560; }
+    /* Small footer spacing to mimic tall mobile screen */
+    .spacer { height: 30vh; }
+  </style>
+</head>
+<body>
+  <div class="topbar">67.227.175.48</div>
+  <div class="container">
+    <div class="card">
+      <div class="card-header">Certificate Information</div>
+      <div class="row">
+        <div class="label">Name:</div>
+        <div class="value">HOGOL INSTITUTE</div>
+      </div>
+      <div class="row">
+        <div class="label">TIN:</div>
+        <div class="value">C08677146R</div>
+      </div>
+      <div class="row">
+        <div class="label">From Date:</div>
+        <div class="value">01-10-2025</div>
+      </div>
+      <div class="row">
+        <div class="label">To Date:</div>
+        <div class="value">31-12-2025</div>
+      </div>
+    </div>
+  </div>
+  <div class="spacer"></div>
+</body>
+</html>
